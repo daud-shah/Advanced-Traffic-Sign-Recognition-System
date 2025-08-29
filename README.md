@@ -32,7 +32,7 @@ A production-ready Flask web application for real-time traffic sign detection wi
 ### Quick Start
 ```bash
 # 1. Clone repo
-git clone https://github.com/yourusername/traffic-sign-recognition.git
+git clone https://github.com/daud-shah/traffic-sign-recognition.git
 cd traffic-sign-recognition
 
 # 2. Create virtual environment
